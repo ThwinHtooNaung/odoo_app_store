@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mmt_user_model_access_admin,mmt.user_model_access admin,model_access.model_mmt_user_model_access,base.group_system,1,1,1,1
+access_product_template_readonly,product.template readonly,product.model_product_template,model_access.group_product_readonly,1,0,0,0
+access_product_product_readonly,product.product readonly,product.model_product_product,model_access.group_product_readonly,1,0,0,0
+access_product_template_edit_no_create,product.template edit no create,product.model_product_template,model_access.group_product_edit_no_create,1,1,0,0
+access_product_product_edit_no_create,product.product edit no create,product.model_product_product,model_access.group_product_edit_no_create,1,1,0,0
+access_product_template_full,product.template full,product.model_product_template,model_access.group_product_full_access,1,1,1,1
+access_product_product_full,product.product full,product.model_product_product,model_access.group_product_full_access,1,1,1,1
+
